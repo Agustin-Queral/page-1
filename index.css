@@ -1,0 +1,173 @@
+/* screen size */
+body {
+  background-color: rgb(255, 255, 255);
+}
+
+@media only screen and (max-width: 768px) {
+  body {
+    background-color: blueviolet;
+  }
+}
+
+@media only screen and (max-width: 370px) {
+  body {
+    background-color: lightblue;
+  }
+  .profile-card {
+    margin: 2.5rem;
+  }
+}
+
+/* Nav Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-family: sans-serif;
+}
+
+.menu-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.menu-icon span {
+  height: 3px;
+  background-color: #333;
+  border-radius: 2px;
+}
+
+.download-btn {
+  background-color: #5956e9;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.rectangle {
+  width: 300px; /* or any width you need */
+  height: 200px; /* or any height you need */
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center; /* horizontal centering */
+  align-items: center; /* vertical centering */
+  border: 2px solid #000000;
+  border-radius: 20px;
+}
+
+.rectangle img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain; /* keeps image aspect ratio */
+}
+/* box1 */
+
+.hollow-rectangle {
+  margin: 40px;
+  width: 400px;
+  height: 300px;
+  border: 4px solid #333;
+  background-color: transparent;
+  position: relative;
+}
+
+.content-box {
+  width: 100%;
+  margin-top: 40px;
+  height: 90%;
+  position: absolute;
+  bottom: 20px; /* shift down */
+  right: 20px; /* shift right */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background-color: rgba(112, 68, 68, 0.9); /* optional */
+  box-sizing: border-box;
+  padding: 1rem;
+}
+.profile-card {
+  width: 320px;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Ring and profile image */
+.profile-wrapper {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 1rem;
+}
+
+.ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 200px;
+  transform: rotate(-160deg);
+}
+
+.segment {
+  fill: none;
+  stroke: royalblue;
+  stroke-width: 4;
+  stroke-dasharray: 100 15;
+  stroke-linecap: round;
+}
+
+.profile-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 140px;
+  height: 140px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin: 0.5rem 0;
+}
+
+.title {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.description {
+  font-size: 0.85rem;
+  color: #444;
+  margin-bottom: 1.5rem;
+}
+
+.social-icons a {
+  margin: 0 0.5rem;
+  color: #555;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #0077ff;
+}
